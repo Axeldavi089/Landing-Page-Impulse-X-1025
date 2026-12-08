@@ -607,7 +607,7 @@ footer strong{display:block;margin-top:8px;font-family:var(--f-display);color:va
       <div>
         <h3>Misión GAMMA · Ventana GAMMA-503-01</h3>
         <p>Viernes 4 de diciembre de 2026, 08:00–08:10 h (hora de Sinaloa). Primer equipo de la ventana del Grupo 503.</p>
-        <p>Impulse X despegó recto desde la rampa y el paracaídas alcanzó a abrirse. Ya de bajada, quedó atorado en las ramas de un árbol, de donde el equipo logró rescatarlo.</p>
+        <p>Impulse X salió derecho de la base. Al terminar la propulsión, el cohete describió una parábola y quedó apuntando hacia abajo; entonces se eyectó la ojiva y el paracaídas se abrió por completo. El viento desvió la ojiva hacia un árbol, de donde el equipo logró rescatarla.</p>
       </div>
       <span class="badge ok" id="gammaBadge">Éxito</span>
     </article>
@@ -625,8 +625,8 @@ footer strong{display:block;margin-top:8px;font-family:var(--f-display);color:va
     <figure class="vid"><video controls preload="none" playsinline poster="media/lanzamiento-normal.jpg" src="media/lanzamiento-normal.mp4"></video><figcaption><b>Vuelo completo</b><span>Del encendido a la recuperación, en cámara normal.</span></figcaption></figure>
   </div>
   <div class="grid2 mt">
-    <div class="card"><h3>Resultado de la misión</h3><p>Impulse X despegó limpio y subió completamente vertical, sin ladearse en ningún momento del ascenso. La carga de eyección se activó justo al llegar al apogeo y el paracaídas se desplegó en el punto más alto del vuelo. En el descenso, el cohete terminó en las ramas de un árbol, de donde el equipo lo recuperó.</p></div>
-    <div class="card"><h3>Estado final del prototipo</h3><p>Recuperamos el prototipo prácticamente completo. El altímetro salió intacto y registró una altura máxima de <strong>56 metros</strong>. El paracaídas tampoco sufrió daños ni quemaduras; lo único que perdimos fueron 4 de sus hilos, que tuvimos que cortar para liberarlo de las ramas del árbol.</p></div>
+    <div class="card"><h3>Resultado de la misión</h3><p>Impulse X encendió y salió de la base con una trayectoria principalmente vertical y estable. Después de que se apagó el motor, el cohete siguió subiendo hasta el apogeo y luego giró en parábola hasta apuntar hacia abajo; la carga de eyección se activó ya en esa posición, separó la ojiva y el paracaídas se desplegó por completo, sin quemaduras. El descenso fue controlado y el aterrizaje suave, pero el viento llevó la ojiva hasta las ramas de un árbol, lo que complicó su recuperación.</p></div>
+    <div class="card"><h3>Estado final del prototipo</h3><p>En la bitácora oficial el prototipo quedó registrado como <strong>recuperado parcialmente</strong>. El altímetro salió intacto y registró una altura máxima de <strong>56 metros</strong>. El paracaídas tampoco sufrió daños ni quemaduras; lo único que perdimos fueron 4 de sus hilos, que tuvimos que cortar para liberarlo de las ramas del árbol.</p></div>
   </div>
 </section>
 
@@ -642,7 +642,7 @@ footer strong{display:block;margin-top:8px;font-family:var(--f-display);color:va
     <div class="card"><h3>Comparación de apogeos</h3><div class="chart" id="bars"></div></div>
     <div class="card">
       <h3>Comportamiento observado</h3>
-      <p>Impulse X alcanzó <strong>56 metros</strong> de altura según el altímetro. El vuelo fue estable de principio a fin: subió en línea recta, sin ladearse, y el paracaídas se abrió por completo justo en el apogeo, lo que permitió un descenso controlado.</p>
+      <p>Impulse X alcanzó <strong>56 metros</strong> de altura según el altímetro. El ascenso fue estable y principalmente vertical. La eyección no ocurrió exactamente en el apogeo: el cohete alcanzó a girar y apuntar hacia abajo antes de que saliera la ojiva, lo que coincide con lo que se ve en el video. Aun así, el paracaídas se abrió por completo y permitió un descenso controlado.</p>
       <h3 class="mt">¿Por qué hubo diferencias?</h3>
       <p>MATLAB predijo 60.8 m y RPL 60 m, pero el altímetro midió 56 m: los dos modelos se pasaron por unos 4 a 5 m (8.6 % y 7.1 % de error). Atribuimos la discrepancia principalmente a dos factores que las simulaciones no contemplan: el <strong>viento</strong> del día del lanzamiento, que roba energía al cohete y desvía parte del impulso de la dirección vertical, y el <strong>ángulo de la guía</strong> de lanzamiento, que al no estar perfectamente vertical hace que una parte del empuje se use en desplazamiento horizontal en lugar de altura.</p>
     </div>
@@ -671,7 +671,7 @@ footer strong{display:block;margin-top:8px;font-family:var(--f-display);color:va
   </div>
   <div class="card mt" style="border-color:rgba(233,29,10,.4)">
     <h3>Reflexión final del equipo</h3>
-    <p>Empezamos sin saber mucho de cohetes y terminamos con uno que voló recto, abrió su paracaídas en el punto más alto y regresó con el altímetro intacto. Lo más valioso fue ver que lo que aprendemos en clase de verdad sirve: con física, matemáticas y computación pudimos predecir el vuelo con un error de 7.1 %. También aprendimos a trabajar en equipo, a repartir tareas y a no rendirnos cuando algo salía mal. Impulse X nos dejó claro que las ideas sí despegan cuando se trabajan en serio.</p>
+    <p>Empezamos sin saber mucho de cohetes y terminamos con uno que voló de forma estable, abrió su paracaídas por completo y regresó con el altímetro intacto. Lo más valioso fue ver que lo que aprendemos en clase de verdad sirve: con física, matemáticas y computación pudimos predecir el vuelo con un error de 7.1 %. También aprendimos a trabajar en equipo, a repartir tareas y a no rendirnos cuando algo salía mal. Impulse X nos dejó claro que las ideas sí despegan cuando se trabajan en serio.</p>
   </div>
 </section>
 
@@ -865,7 +865,7 @@ function fisica(){
   const F=[
     {n:"I",tit:"Despegue – MaxQ",c:"#F0442F",t:"0 s → 1.0 s",txt:"El motor enciende y el empuje supera por mucho al peso. El cohete deja la guía y acelera hasta su velocidad máxima, 27.7 m/s, justo cuando el motor se apaga. Ahí también es máxima la presión del aire (MaxQ)."},
     {n:"II",tit:"MaxQ – Apogeo",c:"#FBBF24",t:"1.0 s → 3.9 s",txt:"Sin empuje, el cohete sigue subiendo por inercia. El peso y el arrastre lo frenan hasta que su velocidad llega a cero en el punto más alto: 60 m según RPL."},
-    {n:"III",tit:"Apogeo – Separación",c:"#C8C8CC",no:"Prácticamente no ocurre: en RPL la separación llega casi al mismo tiempo que el apogeo, y en el vuelo real vimos abrirse el paracaídas justo en el punto más alto.",txt:"Es el tiempo entre el apogeo y la eyección: el cohete empieza a caer mientras termina el retardo del motor, hasta que la carga de eyección separa la ojiva y libera el paracaídas."},
+    {n:"III",tit:"Apogeo – Separación",c:"#C8C8CC",t:"≈ 3.9 s → 4.1 s (RPL)",txt:"Es el tiempo entre el apogeo y la eyección: el cohete empieza a caer mientras termina el retardo del motor, hasta que la carga de eyección separa la ojiva y libera el paracaídas. En nuestro vuelo real esta fase sí ocurrió: después del apogeo el cohete giró y apuntó hacia abajo antes de que saliera la ojiva."},
     {n:"IV",tit:"Recuperación",c:"#4A8FD4",t:"≈ 4 s → 22 s",txt:"El paracaídas se abre y su arrastre crece hasta igualar el peso. El cohete baja a una velocidad casi constante de 3.3 m/s (velocidad terminal) hasta tocar el suelo."}
   ];
   $("#phases").innerHTML=F.map(f=>`<article class="ph${f.no?" no":""}" style="--c:${f.c}"><span class="tag">FASE ${f.n}</span><h3>${f.tit}</h3><p>${f.txt}</p>${f.no?`<span class="no-msg">${f.no}</span>`:`<span class="t">${f.t}</span>`}</article>`).join("");
